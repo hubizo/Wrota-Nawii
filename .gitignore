@@ -1,0 +1,14 @@
+node_modules/
+dist/
+tools/audio/soundfonts/
+tools/audio/build/
+tools/audio/.venv/
+tools/audio/voice_tmp/
+tools/gfx/build/
+tools/gfx/blender_build/
+.venv_tts/
+release/
+.DS_Store
+Assets/Audio/Voices/
+**/__pycache__/
+*.pyc

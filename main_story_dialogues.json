@@ -1,0 +1,92 @@
+[
+  {
+    "id": "main_wszebor_intro",
+    "character": "Mag",
+    "language": "pl",
+    "text": "Podejdź bliżej do Znicza, wędrowcze. Czy czujesz? Dąb suchy jak kość, a płomień słabnie i błękitnieje, jakby go ktoś oddechem z Nawii owiewał. Od trzech nowiów widuję nad Wisłą błędne ogniki, a w noce bez wiatru z północnych kurhanów niesie się szept dawno spalonych rodów."
+  },
+  {
+    "id": "main_wszebor_confess",
+    "character": "Mag",
+    "language": "pl",
+    "text": "Nie chciałem nigdy wypowiadać tego imienia przy Zniczu... Złowiesław nazywał się kiedyś Sławomir. Był moim najzdolniejszym uczniem. Dwanaście zim temu południowi łupieżcy spalili graniczną strażnicę nad Wisłą — zginęli jego bliscy i starszy brat Boruty. Starszyzna nie posłała pomocy ze strachu o cały gród. Sławomir poprzysiągł, że sięgnie po moc Nawii, by już nikt nie podpalił naszych chat. Wygnałem go w noc Dziadów."
+  },
+  {
+    "id": "main_ziemowit_intro",
+    "character": "Narrator",
+    "language": "pl",
+    "text": "Witaj pod dębowym dachem Wiszna. Jako starszy grodu muszę myśleć o palisadzie, żniwach i o tym, żeby rzymskie denary nie przyciągnęły na nas nieszczęścia. Od kiedy banda Gniewka rozbiła obóz na Szlaku Bursztynowym, nikt nie przejeżdża bezpiecznie."
+  },
+  {
+    "id": "main_ziemowit_raid",
+    "character": "Narrator",
+    "language": "pl",
+    "text": "Ten ciężar noszę na barkach każdej zimy... W tamtą mroźną noc mieliśmy dwudziestu wojów i pełne chaty dzieci. Gdybym wyszedł w pole za graniczną strażnicę, łupieżcy spaliliby całe Wiszno. Ocaliłem gród — ale straciliśmy Sławomira. I nigdy nie przestało mnie to boleć."
+  },
+  {
+    "id": "main_boruta_recruit",
+    "character": "Wojownik",
+    "language": "pl",
+    "text": "Spoglądasz, jakbym ci był coś winien. Nazywam się Boruta. Gdy ogień zabrał strażnicę mego brata nad Wisłą, wszyscy ruszyli szukać winnych wśród duchów. Ja wiem, że za klątwą stoi człowiek. Potrzebujesz tarczy przy swoim boku?"
+  },
+  {
+    "id": "main_dobroslawa_recruit",
+    "character": "Dobroslawa",
+    "language": "pl",
+    "text": "Wszebor powiedział mi, że ruszasz badać gaśnięcie Znicza. Nie możesz iść bez kogoś, kto rozumie mowę popiołów i potrafi opatrzyć rany od nawiańskiego żelaza. Zabierzesz mnie ze sobą?"
+  },
+  {
+    "id": "main_radosz_recruit",
+    "character": "Kupiec",
+    "language": "pl",
+    "text": "Psst! Schowaj się za krzakiem, jeśli nie chcesz, żeby łucznicy Gniewka cię wypatrzyli. Jestem Radosz — znam każdą ścieżkę między Wisłą a Dunajem. Jeśli idziesz rozgonić tę hałastrę na szlaku i pod kurhanami, weź łucznika."
+  },
+  {
+    "id": "main_leszy_intro",
+    "character": "BossMrok",
+    "language": "pl",
+    "text": "Krew dębów kapie na mech, śmiertelniku! Przyszliście po więcej drewna, czy przyszliście zapytać, kto wyrwał serce tego kręgu — figurkę Gromowładnego?"
+  },
+  {
+    "id": "main_rusalka_intro",
+    "character": "Rusalka",
+    "language": "pl",
+    "text": "Zimna woda obmywa moją żałobę... Ten łotrzyk ze Szlaku zabrał moje bursztynowe łzy. Przynosisz mi je, śmiertelniku, czy przyszliście dręczyć zmarłą pannę?"
+  },
+  {
+    "id": "main_lucjusz_intro",
+    "character": "Kupiec",
+    "language": "pl",
+    "text": "Salve, podróżniku! Droga z Noricum przez Panonię długa i pełna błota, a tu jeszcze banda Gniewka zagradza trakt na południe. Chcesz handlować, czy pomóc mi otworzyć szlak?"
+  },
+  {
+    "id": "main_gniewko_intro",
+    "character": "Kowal",
+    "language": "pl",
+    "text": "Stój! Przejście przez nasz trakt kosztuje. Rzymski kupiec płaci albo czeka, aż mu wozy zgniją. A ty — masz srebro, czy chcesz powąchać żelazo?"
+  },
+  {
+    "id": "main_morski_car_intro",
+    "character": "BossMrok",
+    "language": "pl",
+    "text": "Sól i piana... Czemu depczesz moje wydmy, lądowy wędrowcze? Ten rzymski okręt przywiózł żelazo i chciwość, a ja zamknąłem ich złoto w falach!"
+  },
+  {
+    "id": "main_zlowieslaw_intro",
+    "character": "BossMrok",
+    "language": "pl",
+    "text": "Tak więc pieski Wszebora doszły aż tutaj... ze świętym żelazem w dłoniach! Nie pojmujecie niczego! Nasze plemiona słabną, a z południa ciągną rzymskie orły. Pragnę jedynie przebudzić duchy naszych przodków z Nawii, by już nikt nie odważył się spalić naszych grodów!"
+  },
+  {
+    "id": "main_zlowieslaw_slawomir",
+    "character": "BossMrok",
+    "language": "pl",
+    "text": "Nie... od dwunastu zim nikt nie nazwał mnie tym imieniem. Dłoń mu drży, a turkusowa mgła wokół kręgu na moment cichnie. Przez maskę popiołu widać zmęczonego człowieka, który stracił wszystko i zapomniał, jak wrócić do domu."
+  },
+  {
+    "id": "main_zlowieslaw_redemption",
+    "character": "BossMrok",
+    "language": "pl",
+    "text": "Dym i popiół opadają... Słyszę szum lipy na placu w Wisznie. Zabierz ten żar, przyjacielu. Pójdę za tobą do Wszebora... choćby miał mnie osądzić cały ród."
+  }
+]

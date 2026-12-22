@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#16100b" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta
+      name="description"
+      content="Wrota Nawii: Pieśń Popiołu i Bursztynu — offline izometryczna gra cRPG w świecie Słowian z I wieku n.e."
+    />
+    <title>Wrota Nawii: Pieśń Popiołu i Bursztynu</title>
+  </head>
+  <body>
+    <div id="app" class="app-root">
+      <!-- Preloader z opowieścią -->
+      <section id="preloader-screen" class="screen screen-preloader" aria-label="Ładowanie gry"></section>
+
+      <!-- Ekran tytułowy -->
+      <section id="title-screen" class="screen screen-title hidden" aria-label="Ekran tytułowy"></section>
+
+      <!-- Kreator postaci -->
+      <section id="chargen-screen" class="screen screen-chargen hidden" aria-label="Kreator postaci"></section>
+
+      <!-- Główny ekran gry -->
+      <section id="game-screen" class="screen screen-game hidden" aria-label="Świat gry">
+        <canvas id="game-canvas" class="game-canvas" tabindex="0"></canvas>
+        <div id="hud-overlay" class="hud-overlay"></div>
+      </section>
+    </div>
+
+    <!-- Natywne okna dialogowe zgodne z Modern Web Guidance -->
+    <dialog id="modal-dialogue" class="game-dialog dialog-dialogue" aria-labelledby="dialogue-speaker-name">
+      <div id="modal-dialogue-content" class="dialog-inner"></div>
+    </dialog>
+
+    <dialog id="modal-panel" class="game-dialog dialog-panel" aria-labelledby="modal-panel-title">
+      <div id="modal-panel-content" class="dialog-inner"></div>
+    </dialog>
+
+    <dialog id="modal-epilogue" class="game-dialog dialog-epilogue" aria-labelledby="epilogue-title">
+      <div id="modal-epilogue-content" class="dialog-inner"></div>
+    </dialog>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

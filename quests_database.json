@@ -1,0 +1,288 @@
+{
+  "location": "Gród Wiszno — Targ i Przystań",
+  "lore_ref": "world_lore.md",
+  "characters": {
+    "msciwoj": {
+      "name": "Mściwój",
+      "role": "Kowal z Braci od Żużla",
+      "voice_profile": "Kowal"
+    },
+    "bogumil": {
+      "name": "Bogumił",
+      "role": "Kupiec ze Szlaku Bursztynowego",
+      "voice_profile": "Kupiec"
+    },
+    "witek": {
+      "name": "Witek",
+      "role": "Chłopak na posyłki z podgrodzia",
+      "voice_profile": "Dziecko"
+    },
+    "radomir": {
+      "name": "Radomir",
+      "role": "Strażnik południowej bramy",
+      "voice_profile": "Straznik"
+    },
+    "boleslawa": {
+      "name": "Bolesława",
+      "role": "Gospodyni chaty biesiadnej",
+      "voice_profile": "Gospodyni"
+    },
+    "dobromir": {
+      "name": "Dobromir",
+      "role": "Młody żerca Świętego Znicza",
+      "voice_profile": "Mag"
+    }
+  },
+  "quests": [
+    {
+      "id": "q_krzywa_waga",
+      "title": "Krzywa waga",
+      "location": "Gród Wiszno — Targ i Przystań",
+      "pattern": "sledztwo_handlowe",
+      "related_quests": ["q_myto_w_blocie"],
+      "quest_giver": {
+        "character_id": "msciwoj",
+        "name": "Mściwój",
+        "role": "Kowal",
+        "motive": "Kupił wór suchego węgla dębowego, a dostał mokrą olchę ze żwirem; piec zgasł, a rano musi oddać groty dla straży."
+      },
+      "hook": "Na placu targowym pęka dębowa beczka i kowal Mściwój wysypuje mokre, ociekające szlamem szczapy prosto w błoto pod nogi gapiów.",
+      "twist": "Węgiel podmienił chłopak na posyłki Witek, bo spłacał dług za rozbitą amforę u strażnika Radomira. Niezależnie od niego kupiec Bogumił chowa pod ladą przewiercony ołowiany odważnik.",
+      "objectives": [
+        "Obejrzyj wysypany węgiel przy kuźni Mściwoja i poszukaj śladu żwiru z nabrzeża.",
+        "Przesłuchaj kupca Bogumiła na kramie albo sprawdź wagę pod jego ladą.",
+        "Znajdź Witka przy przystani i ustal, kto naprawdę podmienił worek.",
+        "Rozstrzygnij sprawę węgla i fałszywego odważnika."
+      ],
+      "branches": [
+        {
+          "id": "expose_merchant",
+          "approach": "ujawnienie_oszustwa",
+          "summary": "Zanieś przewiercony odważnik starszyźnie i zmuś Bogumiła do oddania suchego węgla Mściwojowi.",
+          "consequences": "Bogumił dostaje karę na targu i podnosi ceny dla gracza; Bracia od Żużla dają stałą zniżkę w kuźni, a dług Witka nadal czeka przy bramie."
+        },
+        {
+          "id": "blackmail_merchant",
+          "approach": "szantaz",
+          "summary": "Zatrzymaj ołowiany odważnik i wymuś na Bogumile darmowy suchy węgiel oraz sakiewkę denarów za milczenie.",
+          "consequences": "Kupiec boi się gracza i daje dostęp do towarów spod lady, lecz kowal nie dowiaduje się prawdy o wadze i traci do gracza część zaufania."
+        },
+        {
+          "id": "settle_boy_debt",
+          "approach": "ugoda_przez_dlug",
+          "summary": "Przekonaj Mściwoja, by nie karał Witka, i ureguluj dług chłopaka u strażnika Radomira w zadaniu „Myto w błocie”.",
+          "consequences": "Witek zostaje pomocnikiem w kuźni i przynosi graczowi cynk o wozie z solą; odważnik można oddać po cichu albo spalić w palenisku."
+        }
+      ],
+      "rewards": [
+        { "type": "item", "label": "Klucz do składziku nad wodą" },
+        { "type": "access", "label": "Stała zniżka na ostrzenie i kucie u Mściwoja" },
+        { "type": "reputation", "label": "+15 Bracia od Żużla (lub +10 Kupcy Szlaku przy szantażu)" }
+      ],
+      "dialogues": [
+        {
+          "id": "kw_msciwoj_01",
+          "character": "msciwoj",
+          "emotion": "wsciekly",
+          "text": "Patrz na to błoto. Zapłaciłem za suchy dąb, a w worze pływa mokra olcha i rzeczny żwir."
+        },
+        {
+          "id": "kw_msciwoj_02",
+          "character": "msciwoj",
+          "emotion": "zmeczony",
+          "text": "Piec zgasł przed południem. Do rana muszę oddać dwadzieścia grotów, inaczej żupan zabierze mi miech."
+        },
+        {
+          "id": "kw_bogumil_01",
+          "character": "bogumil",
+          "emotion": "przebiegly",
+          "text": "Panie, waga nie kłamie, a jak kowal nie umie rozpalić, to wina paleniska. Rzuć dwa kruszony, sprawdzę drugi wór."
+        },
+        {
+          "id": "kw_bogumil_02",
+          "character": "bogumil",
+          "emotion": "nerwowy",
+          "text": "Cicho bądź z tym odważnikiem! Ołów sam się wytarł od wody, oddam kowalowi suchy węgiel i jeszcze ci coś dołożę."
+        },
+        {
+          "id": "kw_witek_01",
+          "character": "witek",
+          "emotion": "wystraszony",
+          "text": "Nie bij, nie chciałem! Upuściłem wczoraj amforę strażnika, a on powiedział, że oddam albo mnie zwiąże przy bramie."
+        },
+        {
+          "id": "kw_witek_02",
+          "character": "witek",
+          "emotion": "ulga",
+          "text": "Wiem, gdzie Bogumił chowa zapasowy odważnik. Pod lewą deską przy ladzie, owinięty w mokrą szmatę."
+        }
+      ]
+    },
+    {
+      "id": "q_myto_w_blocie",
+      "title": "Myto w błocie",
+      "location": "Gród Wiszno — Targ i Przystań",
+      "pattern": "afera_urzednicza",
+      "related_quests": ["q_krzywa_waga", "q_sol_bez_smaku"],
+      "quest_giver": {
+        "character_id": "radomir",
+        "name": "Radomir",
+        "role": "Strażnik bramy",
+        "motive": "Stoi trzeci dzień w mokrych butach bez żołdu w soli, więc pobierał myto po cichu i przez błąd zabrał zapieczętowaną skrzynkę ze znakiem żercy."
+      },
+      "hook": "Wóz z solą grzęźnie w koleinie przy południowej bramie, a mały Witek próbuje ściągnąć z paki gliniany dzbanek za plecami ziewającego strażnika.",
+      "twist": "W skrzynce nie ma świętego kadzidła, tylko rachunek dłużny starszyzny i woreczek rzymskich denarów — żupan po cichu kupuje za nie sól mimo zakazu żerców.",
+      "objectives": [
+        "Porozmawiaj z Radomirem przy bramie o zarekwirowanej skrzynce i długu Witka.",
+        "Odszukaj skrzynkę na wozie i sprawdź pieczęć — możesz ją zostawić w spokoju albo podważyć nożem.",
+        "Zdecyduj, komu oddasz skrzynkę i co zrobić z dzbankiem czystej soli na pace."
+      ],
+      "branches": [
+        {
+          "id": "return_sealed",
+          "approach": "lojalnosc_i_ugoda",
+          "summary": "Oddaj nienaruszoną skrzynkę do rąk żupana i wymuś na Radomirze umorzenie długu Witka.",
+          "consequences": "Zamyka wątek długu w „Krzywej wadze”; żupan odstępuje jeden dzbanek czystej soli do rozwiązania „Sól bez smaku”, a straż puszcza gracza nocą bez myta."
+        },
+        {
+          "id": "expose_to_priest",
+          "approach": "donos_frakcyjny",
+          "summary": "Otwórz skrzynkę i pokaż rachunek oraz rzymskie denary młodemu żercy Dobromirowi.",
+          "consequences": "Wybucha kłótnia między starszyzną a żercami; ceny soli na targu rosną na dwa dni, ale gracz zyskuje zaufanie i zioła od Dobromira."
+        },
+        {
+          "id": "steal_denarii",
+          "approach": "kradziez_i_wrobienie",
+          "summary": "Zabierz srebrne denary dla siebie, a pustą skrzynkę podrzuć przy workach Witka.",
+          "consequences": "Gracz zgarnia srebro, ale Radomir ściga chłopaka i zamyka południową bramę po zmroku."
+        }
+      ],
+      "rewards": [
+        { "type": "item", "label": "Płaszcz strażnika grobli (ciepły, odporny na deszcz)" },
+        { "type": "access", "label": "Swobodne przejście bramą po zmroku oraz dzbanek czystej soli" },
+        { "type": "reputation", "label": "+15 Starszyzna Wiszna (lub +15 Żercy Świętego Znicza)" }
+      ],
+      "dialogues": [
+        {
+          "id": "mb_radomir_01",
+          "character": "radomir",
+          "emotion": "zmeczony",
+          "text": "Trzeci dzień w błocie i ani garści soli za służbę. Wziąłem od kupca jedną skrzynkę na myto, a tam pieczęć żercy."
+        },
+        {
+          "id": "mb_radomir_02",
+          "character": "radomir",
+          "emotion": "zestresowany",
+          "text": "Jak żupan zobaczy, że ją ruszałem, będę rąbał drwa do wiosny. Zanieś to po cichu, zanim zrobi się krzyk."
+        },
+        {
+          "id": "mb_witek_01",
+          "character": "witek",
+          "emotion": "szepcze",
+          "text": "Na pace pod sianem stoi mały dzbanek białej soli. Tylko nie mów strażnikowi, bo znowu doliczy mi pół bryłki."
+        },
+        {
+          "id": "mb_radomir_03",
+          "character": "radomir",
+          "emotion": "zaskoczony",
+          "text": "Chwila, to nie kadzidło! To list żupana do kupca z południa i całe srebro za przyszłoroczny transport soli."
+        },
+        {
+          "id": "mb_dobromir_01",
+          "character": "dobromir",
+          "emotion": "surowy",
+          "text": "Żupan zakazał handlu za rzymskie srebro, a sam je chowa pod woskiem. Oddaj ten list, brama się za niego wytłumaczy."
+        },
+        {
+          "id": "mb_radomir_04",
+          "character": "radomir",
+          "emotion": "rezygnacja",
+          "text": "Dobra, dług małego idzie w niepamięć. Masz mój stary płaszcz i hasło na noc, tylko daj mi wreszcie dosuszyć buty."
+        }
+      ]
+    },
+    {
+      "id": "q_sol_bez_smaku",
+      "title": "Sól bez smaku",
+      "location": "Gród Wiszno — Targ i Przystań",
+      "pattern": "dylemat_moralny",
+      "related_quests": ["q_myto_w_blocie"],
+      "quest_giver": {
+        "character_id": "boleslawa",
+        "name": "Bolesława",
+        "role": "Gospodyni chaty biesiadnej",
+        "motive": "Dwa garnce kupionej soli okazały się w połowie mieloną kredą; goście plują polewką i żądają zwrotu bursztynów przed dniem targowym."
+      },
+      "hook": "Przed chatą biesiadną dwaj drwale wylewają białawą, mętną polewkę prosto w rynsztok i kłócą się z Bolesławą o zwrot kruszonu.",
+      "twist": "Kredę dosypał młody żerca Dobromir — podbierał czystą sól ze spiżarni gospodyni, żeby zasolić bagienne zioła na maść przeciw gorączce dla chorych dzieci na podgrodziu.",
+      "objectives": [
+        "Spróbuj soli z garnca Bolesławy i prześledź biały osad prowadzący od drzwi spiżarni.",
+        "Przyprzyj do muru winowajcę w izbie ziołowej przy Zniczu.",
+        "Wybierz, kto dostanie pozostałą czystą sól przed wieczorną ucztą."
+      ],
+      "branches": [
+        {
+          "id": "share_and_brine",
+          "approach": "kompromis",
+          "summary": "Podziel zapas i pomóż Bolesławie zrobić ziołową solankę zamiast czystej soli — wystarczy i na mięso, i na maści.",
+          "consequences": "Bolesława narzeka, ale chwali pomysł; dzieci na podgrodziu dostają maść, a gracz otrzymuje recepturę ziołowej solanki."
+        },
+        {
+          "id": "take_all_for_tavern",
+          "approach": "sila_lub_przymus",
+          "summary": "Odbierz całą czystą sól Dobromirowi siłą lub groźbą skargi do starszyzny i oddaj ją karczmie.",
+          "consequences": "Uczta przebiega bez strat, gospodyni płaci więcej i daje nóż rzeźnicki, lecz dwoje dzieci gorączkuje dłużej, a żercy odmawiają pomocy graczowi."
+        },
+        {
+          "id": "use_gate_salt",
+          "approach": "powiazanie_questow",
+          "summary": "Przynieś dzbanek czystej soli zdobyty w zadaniu „Myto w błocie” i zakop sprawę przed mieszkańcami.",
+          "consequences": "Najczystsze wyjście: karczma ratuje mięso, Dobromir kończy maści, a obie frakcje podnoszą zaufanie do gracza."
+        }
+      ],
+      "rewards": [
+        { "type": "item", "label": "Nóż rzeźnicki z hartowanego żelaza lub receptura Ziołowej solanki" },
+        { "type": "access", "label": "Darmowy ciepły posiłek i nocleg w chacie biesiadnej" },
+        { "type": "reputation", "label": "+15 Chata biesiadna oraz +10 Żercy Świętego Znicza (przy kompromisie)" }
+      ],
+      "dialogues": [
+        {
+          "id": "ss_boleslawa_01",
+          "character": "boleslawa",
+          "emotion": "wsciekla",
+          "text": "Skosztuj tego — sama kreda i biały pył! Drwale zaraz mi ławy połamią, a ja dałam za to dobre łzy."
+        },
+        {
+          "id": "ss_boleslawa_02",
+          "character": "boleslawa",
+          "emotion": "praktyczna",
+          "text": "Do nocy muszę zasolić pół dzika. Znajdź tego, kto mi zamienił garnce, zanim całe podgrodzie spluje się na mój próg."
+        },
+        {
+          "id": "ss_dobromir_01",
+          "character": "dobromir",
+          "emotion": "zaklopotany",
+          "text": "Tak, to ja wysypałem kredę do jej garnca. Pomyślałem, że jedną noc karczma przeżyje, a dzieciakowi kowalowej spadał oddech."
+        },
+        {
+          "id": "ss_dobromir_02",
+          "character": "dobromir",
+          "emotion": "stanowczy",
+          "text": "Bez czystej soli zioła z bagna zgniją do rana. Możesz mi to zabrać, ale sam potem staniesz nad ich kołyską."
+        },
+        {
+          "id": "ss_boleslawa_03",
+          "character": "boleslawa",
+          "emotion": "zlagodniala",
+          "text": "Pysk ma niewyparzony, ale głowę nie od parady. Dzielmy po połowie i niech chłop nie waży się sypać wapna do mojej zupy."
+        },
+        {
+          "id": "ss_boleslawa_04",
+          "character": "boleslawa",
+          "emotion": "zadowolona",
+          "text": "No, ta sól od bramy trzyma jak trzeba! Siadaj przy ogniu, miska gorącej polewki dziś na mój koszt."
+        }
+      ]
+    }
+  ]
+}

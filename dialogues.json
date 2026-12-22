@@ -1,0 +1,164 @@
+[
+  {
+    "id": "kw_msciwoj_01",
+    "character": "Kowal",
+    "language": "pl",
+    "text": "Patrz na to błoto. Zapłaciłem za suchy dąb, a w worze pływa mokra olcha i rzeczny żwir.",
+    "speaker": "Mściwój",
+    "emotion": "wsciekly",
+    "quest_id": "q_krzywa_waga"
+  },
+  {
+    "id": "kw_msciwoj_02",
+    "character": "Kowal",
+    "language": "pl",
+    "text": "Piec zgasł przed południem. Do rana muszę oddać dwadzieścia grotów, inaczej żupan zabierze mi miech.",
+    "speaker": "Mściwój",
+    "emotion": "zmeczony",
+    "quest_id": "q_krzywa_waga"
+  },
+  {
+    "id": "kw_bogumil_01",
+    "character": "Kupiec",
+    "language": "pl",
+    "text": "Panie, waga nie kłamie, a jak kowal nie umie rozpalić, to wina paleniska. Rzuć dwa kruszony, sprawdzę drugi wór.",
+    "speaker": "Bogumił",
+    "emotion": "przebiegly",
+    "quest_id": "q_krzywa_waga"
+  },
+  {
+    "id": "kw_bogumil_02",
+    "character": "Kupiec",
+    "language": "pl",
+    "text": "Cicho bądź z tym odważnikiem! Ołów sam się wytarł od wody, oddam kowalowi suchy węgiel i jeszcze ci coś dołożę.",
+    "speaker": "Bogumił",
+    "emotion": "nerwowy",
+    "quest_id": "q_krzywa_waga"
+  },
+  {
+    "id": "kw_witek_01",
+    "character": "Dziecko",
+    "language": "pl",
+    "text": "Nie bij, nie chciałem! Upuściłem wczoraj amforę strażnika, a on powiedział, że oddam albo mnie zwiąże przy bramie.",
+    "speaker": "Witek",
+    "emotion": "wystraszony",
+    "quest_id": "q_krzywa_waga"
+  },
+  {
+    "id": "kw_witek_02",
+    "character": "Dziecko",
+    "language": "pl",
+    "text": "Wiem, gdzie Bogumił chowa zapasowy odważnik. Pod lewą deską przy ladzie, owinięty w mokrą szmatę.",
+    "speaker": "Witek",
+    "emotion": "ulga",
+    "quest_id": "q_krzywa_waga"
+  },
+  {
+    "id": "mb_radomir_01",
+    "character": "Straznik",
+    "language": "pl",
+    "text": "Trzeci dzień w błocie i ani garści soli za służbę. Wziąłem od kupca jedną skrzynkę na myto, a tam pieczęć żercy.",
+    "speaker": "Radomir",
+    "emotion": "zmeczony",
+    "quest_id": "q_myto_w_blocie"
+  },
+  {
+    "id": "mb_radomir_02",
+    "character": "Straznik",
+    "language": "pl",
+    "text": "Jak żupan zobaczy, że ją ruszałem, będę rąbał drwa do wiosny. Zanieś to po cichu, zanim zrobi się krzyk.",
+    "speaker": "Radomir",
+    "emotion": "zestresowany",
+    "quest_id": "q_myto_w_blocie"
+  },
+  {
+    "id": "mb_witek_01",
+    "character": "Dziecko",
+    "language": "pl",
+    "text": "Na pace pod sianem stoi mały dzbanek białej soli. Tylko nie mów strażnikowi, bo znowu doliczy mi pół bryłki.",
+    "speaker": "Witek",
+    "emotion": "szepcze",
+    "quest_id": "q_myto_w_blocie"
+  },
+  {
+    "id": "mb_radomir_03",
+    "character": "Straznik",
+    "language": "pl",
+    "text": "Chwila, to nie kadzidło! To list żupana do kupca z południa i całe srebro za przyszłoroczny transport soli.",
+    "speaker": "Radomir",
+    "emotion": "zaskoczony",
+    "quest_id": "q_myto_w_blocie"
+  },
+  {
+    "id": "mb_dobromir_01",
+    "character": "Mag",
+    "language": "pl",
+    "text": "Żupan zakazał handlu za rzymskie srebro, a sam je chowa pod woskiem. Oddaj ten list, brama się za niego wytłumaczy.",
+    "speaker": "Dobromir",
+    "emotion": "surowy",
+    "quest_id": "q_myto_w_blocie"
+  },
+  {
+    "id": "mb_radomir_04",
+    "character": "Straznik",
+    "language": "pl",
+    "text": "Dobra, dług małego idzie w niepamięć. Masz mój stary płaszcz i hasło na noc, tylko daj mi wreszcie dosuszyć buty.",
+    "speaker": "Radomir",
+    "emotion": "rezygnacja",
+    "quest_id": "q_myto_w_blocie"
+  },
+  {
+    "id": "ss_boleslawa_01",
+    "character": "Gospodyni",
+    "language": "pl",
+    "text": "Skosztuj tego — sama kreda i biały pył! Drwale zaraz mi ławy połamią, a ja dałam za to dobre łzy.",
+    "speaker": "Bolesława",
+    "emotion": "wsciekla",
+    "quest_id": "q_sol_bez_smaku"
+  },
+  {
+    "id": "ss_boleslawa_02",
+    "character": "Gospodyni",
+    "language": "pl",
+    "text": "Do nocy muszę zasolić pół dzika. Znajdź tego, kto mi zamienił garnce, zanim całe podgrodzie spluje się na mój próg.",
+    "speaker": "Bolesława",
+    "emotion": "praktyczna",
+    "quest_id": "q_sol_bez_smaku"
+  },
+  {
+    "id": "ss_dobromir_01",
+    "character": "Mag",
+    "language": "pl",
+    "text": "Tak, to ja wysypałem kredę do jej garnca. Pomyślałem, że jedną noc karczma przeżyje, a dzieciakowi kowalowej spadał oddech.",
+    "speaker": "Dobromir",
+    "emotion": "zaklopotany",
+    "quest_id": "q_sol_bez_smaku"
+  },
+  {
+    "id": "ss_dobromir_02",
+    "character": "Mag",
+    "language": "pl",
+    "text": "Bez czystej soli zioła z bagna zgniją do rana. Możesz mi to zabrać, ale sam potem staniesz nad ich kołyską.",
+    "speaker": "Dobromir",
+    "emotion": "stanowczy",
+    "quest_id": "q_sol_bez_smaku"
+  },
+  {
+    "id": "ss_boleslawa_03",
+    "character": "Gospodyni",
+    "language": "pl",
+    "text": "Pysk ma niewyparzony, ale głowę nie od parady. Dzielmy po połowie i niech chłop nie waży się sypać wapna do mojej zupy.",
+    "speaker": "Bolesława",
+    "emotion": "zlagodniala",
+    "quest_id": "q_sol_bez_smaku"
+  },
+  {
+    "id": "ss_boleslawa_04",
+    "character": "Gospodyni",
+    "language": "pl",
+    "text": "No, ta sól od bramy trzyma jak trzeba! Siadaj przy ogniu, miska gorącej polewki dziś na mój koszt.",
+    "speaker": "Bolesława",
+    "emotion": "zadowolona",
+    "quest_id": "q_sol_bez_smaku"
+  }
+]

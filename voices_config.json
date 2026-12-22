@@ -1,0 +1,233 @@
+{
+  "audio": {
+    "output_dir": "Assets/Audio/Voices",
+    "format": "wav",
+    "sample_rate": 44100,
+    "channels": 1,
+    "target_lufs": -16,
+    "true_peak_db": -1.5,
+    "lra": 11,
+    "silence_threshold_db": -45,
+    "silence_pad_s": 0.04,
+    "fade_ms": 15
+  },
+  "kokoro_model": "mlx-community/Kokoro-82M-bf16",
+  "voices": {
+    "Narrator": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "bm_george",
+        "lang_code": "b",
+        "speed": 0.92,
+        "pitch_semitones": -1.0,
+        "ffmpeg_eq": "equalizer=f=130:t=q:w=0.9:g=2.2,equalizer=f=3200:t=q:w=1.2:g=1.4"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-MarekNeural",
+        "rate": "-8%",
+        "pitch": "-5Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=130:t=q:w=0.9:g=2.5,equalizer=f=3100:t=q:w=1.2:g=1.2"
+      }
+    },
+    "Kupiec": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "am_adam",
+        "lang_code": "a",
+        "speed": 1.06,
+        "pitch_semitones": 0.3,
+        "ffmpeg_eq": "equalizer=f=180:t=q:w=1.0:g=1.0,equalizer=f=2400:t=q:w=1.1:g=2.0"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-MarekNeural",
+        "rate": "+7%",
+        "pitch": "+4Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=200:t=q:w=1.0:g=1.2,equalizer=f=2500:t=q:w=1.1:g=1.8"
+      }
+    },
+    "Wojownik": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "am_michael",
+        "lang_code": "a",
+        "speed": 0.96,
+        "pitch_semitones": -1.6,
+        "ffmpeg_eq": "equalizer=f=115:t=q:w=0.9:g=3.2,equalizer=f=2800:t=q:w=1.2:g=1.5"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-MarekNeural",
+        "rate": "-4%",
+        "pitch": "-12Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=120:t=q:w=0.9:g=3.0,equalizer=f=2600:t=q:w=1.2:g=1.4"
+      }
+    },
+    "Mag": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "bm_lewis",
+        "lang_code": "b",
+        "speed": 0.88,
+        "pitch_semitones": -0.6,
+        "ffmpeg_eq": "equalizer=f=170:t=q:w=1.0:g=1.8,equalizer=f=4200:t=q:w=1.0:g=1.6,aecho=0.8:0.88:38:0.12"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-MarekNeural",
+        "rate": "-11%",
+        "pitch": "-8Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=175:t=q:w=1.0:g=1.8,equalizer=f=4000:t=q:w=1.0:g=1.5,aecho=0.8:0.88:38:0.12"
+      }
+    },
+    "Dziecko": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "af_sky",
+        "lang_code": "a",
+        "speed": 1.12,
+        "pitch_semitones": 3.0,
+        "ffmpeg_eq": "equalizer=f=320:t=q:w=1.0:g=-1.5,equalizer=f=3600:t=q:w=1.0:g=2.4"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-ZofiaNeural",
+        "rate": "+12%",
+        "pitch": "+22Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=320:t=q:w=1.0:g=-1.8,equalizer=f=3800:t=q:w=1.0:g=2.2"
+      }
+    },
+    "Kowal": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "am_michael",
+        "lang_code": "a",
+        "speed": 0.94,
+        "pitch_semitones": -2.0,
+        "ffmpeg_eq": "equalizer=f=110:t=q:w=0.9:g=3.4,equalizer=f=2200:t=q:w=1.1:g=1.4"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-MarekNeural",
+        "rate": "-6%",
+        "pitch": "-16Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=110:t=q:w=0.9:g=3.2,equalizer=f=2100:t=q:w=1.1:g=1.4"
+      }
+    },
+    "Straznik": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "bm_george",
+        "lang_code": "b",
+        "speed": 0.90,
+        "pitch_semitones": -1.3,
+        "ffmpeg_eq": "equalizer=f=145:t=q:w=1.0:g=2.0,equalizer=f=1900:t=q:w=1.2:g=-1.0"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-MarekNeural",
+        "rate": "-10%",
+        "pitch": "-10Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=145:t=q:w=1.0:g=2.2,equalizer=f=1900:t=q:w=1.2:g=-0.8"
+      }
+    },
+    "Gospodyni": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "af_bella",
+        "lang_code": "a",
+        "speed": 1.04,
+        "pitch_semitones": -0.4,
+        "ffmpeg_eq": "equalizer=f=210:t=q:w=1.0:g=1.5,equalizer=f=3000:t=q:w=1.1:g=1.6"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-ZofiaNeural",
+        "rate": "+4%",
+        "pitch": "-6Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=210:t=q:w=1.0:g=1.6,equalizer=f=2900:t=q:w=1.1:g=1.4"
+      }
+    },
+    "BossMrok": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "bm_george",
+        "lang_code": "b",
+        "speed": 0.86,
+        "pitch_semitones": -2.8,
+        "ffmpeg_eq": "equalizer=f=100:t=q:w=0.9:g=3.6,equalizer=f=2800:t=q:w=1.1:g=1.0,aecho=0.8:0.86:48:0.16"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-MarekNeural",
+        "rate": "-14%",
+        "pitch": "-18Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=105:t=q:w=0.9:g=3.4,equalizer=f=2600:t=q:w=1.1:g=1.0,aecho=0.8:0.86:48:0.16"
+      }
+    },
+    "Rusalka": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "af_sky",
+        "lang_code": "a",
+        "speed": 0.90,
+        "pitch_semitones": 0.6,
+        "ffmpeg_eq": "equalizer=f=280:t=q:w=1.0:g=-1.2,equalizer=f=4500:t=q:w=1.0:g=2.2,aecho=0.8:0.88:55:0.18"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-ZofiaNeural",
+        "rate": "-8%",
+        "pitch": "+6Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=280:t=q:w=1.0:g=-1.2,equalizer=f=4400:t=q:w=1.0:g=2.0,aecho=0.8:0.88:55:0.18"
+      }
+    },
+    "Dobroslawa": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "af_heart",
+        "lang_code": "a",
+        "speed": 0.98,
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=220:t=q:w=1.0:g=1.2,equalizer=f=3200:t=q:w=1.1:g=1.4"
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-ZofiaNeural",
+        "rate": "+0%",
+        "pitch": "-2Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": "equalizer=f=220:t=q:w=1.0:g=1.2,equalizer=f=3200:t=q:w=1.1:g=1.4"
+      }
+    },
+    "default": {
+      "en": {
+        "engine": "kokoro",
+        "voice": "af_heart",
+        "lang_code": "a",
+        "speed": 1.0,
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": ""
+      },
+      "pl": {
+        "engine": "edge",
+        "voice": "pl-PL-MarekNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pitch_semitones": 0.0,
+        "ffmpeg_eq": ""
+      }
+    }
+  }
+}
