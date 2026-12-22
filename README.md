@@ -7,6 +7,7 @@
 ![Zadania](https://img.shields.io/badge/Zadania-24%20wieloetapowe-C9963A?style=flat-square)
 ![Blender 3D](https://img.shields.io/badge/Blender-4.4%20Cycles%20Sprites-F5792A?style=flat-square&logo=blender&logoColor=white)
 ![Dubbing](https://img.shields.io/badge/Polski%20Dubbing-Neuronowy%20Offline-5E35B1?style=flat-square)
+![Licencja](https://img.shields.io/badge/Licencja-All%20Rights%20Reserved-B71C1C?style=flat-square)
 
 **100% offline izometryczna gra cRPG w stylu *Baldur's Gate***, ściśle osadzona w realiach Słowian sprzed dwóch tysięcy lat (**I wiek n.e., kultura przeworska / Wenedowie, dorzecze Wisły i Szlak Bursztynowy**).
 
@@ -169,3 +170,18 @@ Każda kraina posiada mgłę wojny, dynamiczny cykl dnia i nocy, pogodę (*Pogod
 - **E** — szybka interakcja · **Q** — szybkie leczenie · **X** — szybka maść/miód/kadzidło · **A** — atak drużyny · **H** — wstrzymaj drużynę.
 - **1–4 / 0** — wybór postaci lub całej drużyny.
 - **I** Ekwipunek · **V** Rzemiosło i Runy · **C** Postać i Talenty · **J** Kronika zadań · **K** Księga wiedzy · **M** Mapa świata · **R** Obozowisko · **F** Centruj kamerę · **F5 / F9** Szybki zapis / Menu.
+
+---
+
+## ⚖️ Prawa autorskie i Regulamin (Licencja)
+
+**Copyright © 2026 hubizo. Wszelkie prawa zastrzeżone (*All Rights Reserved*).**
+
+Projekt **„WROTA NAWII: Pieśń Popiołu i Bursztynu”** (kod źródłowy, pliki wynikowe, grafika 2D/3D, animacje, muzyka, dźwięki, dubbing, fabuła, zadania, dialogi i dokumentacja) jest chroniony na mocy **Ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych**, Kodeksu cywilnego oraz konwencji międzynarodowych (w tym Konwencji berneńskiej).
+
+- **Dozwolone bez zgody:** pobieranie i granie do własnego użytku osobistego (niekomercyjnego), poglądowe przeglądanie kodu na GitHubie oraz publikowanie zrzutów ekranu, recenzji, nagrań wideo z rozgrywki i krótkich cytatów **wyłącznie z podaniem autora**:
+  `WROTA NAWII: Pieśń Popiołu i Bursztynu — Autor: hubizo (https://github.com/hubizo/Wrota-Nawii)`
+- **Zabronione bez uprzedniej pisemnej zgody Autora:** sprzedaż i użycie komercyjne, kopiowanie, powielanie, ponowne publikowanie (reupload/mirror), rozpowszechnianie modyfikacji/utworów zależnych, usuwanie informacji o autorstwie oraz wykorzystywanie zasobów do trenowania modeli AI/ML (*TDM opt-out*).
+- **Narzędzia i biblioteki zewnętrzne** użyte przy budowie projektu podlegają odrębnym licencjom swoich twórców.
+
+Pełna treść regulaminu (PL + streszczenie EN) znajduje się w pliku **[LICENSE](LICENSE)**. Zapytania o zgodę na użycie komercyjne lub dystrybucję proszę kierować do autora przez repozytorium GitHub.

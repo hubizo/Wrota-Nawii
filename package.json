@@ -2,6 +2,8 @@
   "name": "wrota-nawii",
   "version": "1.0.0",
   "private": true,
+  "author": "hubizo",
+  "license": "UNLICENSED",
   "description": "Wrota Nawii: Pieśń Popiołu i Bursztynu — offline izometryczna gra cRPG osadzona w świecie Słowian z I wieku n.e.",
   "type": "module",
   "scripts": {

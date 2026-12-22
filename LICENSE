@@ -1,0 +1,158 @@
+REGULAMIN KORZYSTANIA I LICENCJA — WSZELKIE PRAWA ZASTRZEŻONE (ALL RIGHTS RESERVED)
+================================================================================
+
+Copyright (c) 2026 hubizo. Wszelkie prawa zastrzeżone / All Rights Reserved.
+
+Oficjalne repozytorium projektu: https://github.com/hubizo/Wrota-Nawii
+
+
+1. PRZEDMIOT OCHRONY I PODSTAWA PRAWNA
+--------------------------------------------------------------------------------
+Niniejszy regulamin określa zasady korzystania z gry komputerowej
+„WROTA NAWII: Pieśń Popiołu i Bursztynu” (dalej: „Utwór”), w tym wszelkich jej
+autorskich elementów: kodu źródłowego i architektury, plików wynikowych (w tym
+dist/index.html oraz paczek wydaniowych), grafiki 2D/3D, atlasów tekstur,
+sprite'ów, portretów, animacji, muzyki, efektów dźwiękowych, nagrań głosowych
+(dubbingu i narracji), fabuły, zadań (questów), dialogów, tekstów, nazw własnych
+oraz dokumentacji.
+
+Utwór stanowi przedmiot ochrony prawa autorskiego w rozumieniu:
+- Ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych
+  (t.j. Dz.U. z późn. zm.),
+- Ustawy z dnia 23 kwietnia 1964 r. — Kodeks cywilny,
+- obowiązujących międzynarodowych umów i konwencji o ochronie własności
+  intelektualnej (w tym Konwencji berneńskiej).
+
+Wyłącznym właścicielem autorskich praw majątkowych i osobistych do Utworu jest
+jego Autor: hubizo (dalej: „Autor”).
+
+
+2. DOZWOLONY ZAKRES KORZYSTANIA (BEZ DODATKOWEJ ZGODY AUTORA)
+--------------------------------------------------------------------------------
+Bez uprzedniej pisemnej zgody Autora użytkownik jest uprawniony wyłącznie do:
+
+a) Własnego użytku osobistego, niekomercyjnego: pobrania, uruchomienia i grania
+   w Utwór w celach prywatnych (w granicach dozwolonego użytku osobistego
+   przewidzianego obowiązującym prawem).
+b) Przeglądania kodu źródłowego: zapoznawania się z kodem źródłowym w oficjalnym
+   repozytorium GitHub w celach poglądowych lub edukacyjnych — bez prawa do jego
+   kopiowania, powielania, modyfikowania w celu redystrybucji ani ponownego
+   wykorzystywania w innych projektach.
+c) Prawa cytatu i materiałów informacyjnych: publikowania zrzutów ekranu,
+   recenzji, artykułów, nagrań wideo z rozgrywki (Let's Play, streamy) oraz
+   krótkich fragmentów Utworu w granicach dozwolonego prawa cytatu (art. 29
+   ustawy o prawie autorskim i prawach pokrewnych), wyłącznie pod warunkiem
+   wyraźnego podania autora, tytułu Utworu oraz linku do oficjalnego
+   repozytorium zgodnie z punktem 4 poniżej.
+
+
+3. CZYNNOŚCI ZAKAZANE BEZ UPRZEDNIEJ, WYRAŹNEJ, PISEMNEJ ZGODY AUTORA
+--------------------------------------------------------------------------------
+Z zastrzeżeniem bezwzględnie obowiązujących przepisów prawa, bez uprzedniej,
+wyraźnej, pisemnej zgody Autora ZABRANIA SIĘ:
+
+a) Sprzedaży i wykorzystania komercyjnego: sprzedaży Utworu lub jakichkolwiek
+   jego części, odpłatnej dystrybucji, wynajmu, dzierżawy, monetyzacji plików
+   gry, dołączania Utworu do płatnych pakietów, aplikacji, stron internetowych
+   lub usług komercyjnych.
+b) Kopiowania i rozpowszechniania: kopiowania, powielania, ponownego
+   publikowania (reuploadów, mirrorów), udostępniania w innych repozytoriach,
+   sklepach, katalogach oprogramowania lub serwisach hostingowych jakichkolwiek
+   plików Utworu — w tym kodu źródłowego, plików wynikowych, grafik, modeli 3D,
+   muzyki, efektów dźwiękowych, nagrań głosowych i tekstów.
+c) Tworzenia i rozpowszechniania utworów zależnych: publicznego udostępniania
+   zmodyfikowanych wersji, forków z redystrybucją, klonów, portów, tłumaczeń
+   lub adaptacji Utworu bądź jego zasobów.
+d) Usuwania lub zmiany oznaczeń: usuwania, ukrywania, modyfikowania lub
+   pomijania informacji o prawach autorskich, autorstwie, źródle pochodzenia
+   lub treści niniejszego regulaminu.
+e) Eksploracji tekstów i danych oraz trenowania AI/ML (TDM opt-out):
+   zwielokrotniania, pobierania i wykorzystywania kodu źródłowego, tekstów,
+   dialogów, grafik, modeli, muzyki lub nagrań głosowych Utworu do trenowania,
+   walidacji lub dostrajania modeli sztucznej inteligencji i uczenia maszynowego
+   (wyraźne zastrzeżenie uprawnionego w rozumieniu art. 26³ ustawy o prawie
+   autorskim i prawach pokrewnych oraz art. 4 ust. 3 dyrektywy (UE) 2019/790).
+
+
+4. OBOWIĄZEK PODANIA AUTORA (ATRYBUCJA)
+--------------------------------------------------------------------------------
+Każde dozwolone publiczne użycie fragmentów Utworu (np. w recenzji, artykule,
+cytacie, nagraniu wideo, streamie lub na podstawie odrębnej pisemnej zgody
+Autora) wymaga wyraźnego, czytelnego i niewprowadzającego w błąd podania
+następującej noty:
+
+    WROTA NAWII: Pieśń Popiołu i Bursztynu — Autor: hubizo
+    (https://github.com/hubizo/Wrota-Nawii)
+
+Niedopuszczalne jest sugerowanie, że Autor popiera, współtworzy lub sponsoruje
+zewnętrzny materiał albo produkt bez jego wyraźnej zgody.
+
+
+5. KOMPONENTY I NARZĘDZIA PODMIOTÓW TRZECICH
+--------------------------------------------------------------------------------
+Niniejszy regulamin dotyczy wyłącznie autorskich elementów Utworu „WROTA NAWII:
+Pieśń Popiołu i Bursztynu”. Zewnętrzne biblioteki, środowiska uruchomieniowe
+oraz narzędzia deweloperskie i twórcze wykorzystywane podczas budowy lub
+generowania zasobów (w szczególności TypeScript, Vite, vite-plugin-singlefile,
+Vitest, Blender, FluidSynth oraz zewnętrzne silniki syntezy mowy / TTS i
+banki dźwięków) pozostają własnością swoich twórców i podlegają ich odrębnym
+licencjom.
+
+
+6. WYŁĄCZENIE GWARANCJI I ODPOWIEDZIALNOŚCI
+--------------------------------------------------------------------------------
+Utwór jest udostępniany w stanie „takim, jakim jest” („AS IS”), bez jakichkolwiek
+gwarancji wyraźnych ani dorozumianych, w tym gwarancji przydatności handlowej,
+przydatności do określonego celu czy braku błędów. W maksymalnym zakresie
+dopuszczalnym przez obowiązujące prawo polskie Autor nie ponosi odpowiedzialności
+za jakiekolwiek szkody bezpośrednie lub pośrednie wynikające z korzystania z
+Utworu lub niemożności korzystania z niego. Postanowienie to nie ogranicza praw
+wynikających z bezwzględnie obowiązujących przepisów prawa.
+
+
+7. NARUSZENIE REGULAMINU, PRAWO WŁAŚCIWE I KONTAKT
+--------------------------------------------------------------------------------
+Naruszenie niniejszego regulaminu lub autorskich praw majątkowych i osobistych
+Autora pociąga za sobą odpowiedzialność cywilną i karną przewidzianą w
+obowiązujących przepisach prawa, w szczególności w ustawie z dnia 4 lutego
+1994 r. o prawie autorskim i prawach pokrewnych.
+
+Do niniejszego regulaminu stosuje się prawo Rzeczypospolitej Polskiej.
+Wszelkie zapytania dotyczące zgody na kopiowanie, dystrybucję, użycie
+komercyjne, adaptację lub współpracę należy kierować do Autora (`hubizo`) za
+pośrednictwem oficjalnego repozytorium GitHub:
+https://github.com/hubizo/Wrota-Nawii
+
+
+================================================================================
+ENGLISH SUMMARY — ALL RIGHTS RESERVED
+================================================================================
+
+Copyright (c) 2026 hubizo. All Rights Reserved.
+
+This repository contains the game "WROTA NAWII: Pieśń Popiołu i Bursztynu"
+(source code, builds, 2D/3D art, sprites, animations, music, sound effects,
+voice recordings, story, quests, dialogues, and documentation).
+
+You may:
+- Download and play the game solely for personal, non-commercial use.
+- View the source code in this repository for inspection/educational purposes.
+- Share screenshots, reviews, articles, gameplay videos, or short excerpts
+  within fair quotation limits, PROVIDED you clearly credit the author and link
+  to the official repository:
+  "WROTA NAWII: Pieśń Popiołu i Bursztynu — Author: hubizo (https://github.com/hubizo/Wrota-Nawii)"
+
+Without prior, express, written permission from the author, you may NOT:
+- Sell, rent, monetize, or commercially exploit the game or any part of it.
+- Copy, reproduce, redistribute, re-upload, mirror, or publish the game or any
+  of its assets (code, art, audio, voices, story, text).
+- Publicly distribute modified versions, forks, clones, or derivative works.
+- Remove or alter copyright notices, attribution, or this license.
+- Use any part of this project for text and data mining (TDM) or training/
+  fine-tuning AI/ML models (explicit TDM opt-out pursuant to Article 4(3) of
+  Directive (EU) 2019/790 and Article 26³ of the Polish Copyright Act).
+
+Third-party libraries and build tools remain subject to their respective
+licenses. The game is provided "AS IS" without warranty of any kind, to the
+maximum extent permitted by applicable Polish law. For licensing inquiries,
+contact the author (`hubizo`) via https://github.com/hubizo/Wrota-Nawii.
